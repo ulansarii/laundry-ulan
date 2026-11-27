@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    .panel {
+        @apply bg-white border border-slate-200/80 rounded-2xl shadow-sm p-6;
+    }
+
+    .panel-header {
+        @apply flex flex-wrap items-center justify-between gap-4 mb-5;
+    }
+
+    .panel-header h3 {
+        @apply text-lg font-semibold text-slate-900;
+    }
+
+    .form-control {
+        @apply w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder-slate-400 shadow-sm transition focus:border-pink-500 focus:outline-none focus:ring-2 focus:ring-pink-500/20;
+    }
+
+    .form-grid {
+        @apply grid grid-cols-1 md:grid-cols-2 gap-5;
+    }
+
+    .form-group {
+        @apply space-y-1.5;
+    }
+
+    .form-group label {
+        @apply block text-sm font-medium text-slate-700;
+    }
+
+    .btn {
+        @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition focus:outline-none focus:ring-2 focus:ring-offset-2 cursor-pointer;
+    }
+
+    .btn-sm {
+        @apply rounded-lg px-3 py-1.5 text-xs font-semibold;
+    }
+
+    .btn-primary {
+        @apply bg-pink-600 text-white hover:bg-pink-700 focus:ring-pink-500 shadow-sm;
+    }
+
+    .btn-success {
+        @apply bg-sky-600 text-white hover:bg-sky-700 focus:ring-sky-500 shadow-sm;
+    }
+
+    .btn-secondary {
+        @apply bg-white text-slate-700 border border-slate-300 hover:bg-slate-50 focus:ring-slate-400 shadow-sm;
+    }
+
+    .btn-danger {
+        @apply bg-rose-600 text-white hover:bg-rose-700 focus:ring-rose-500 shadow-sm;
+    }
+
+    .badge-status {
+        @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-semibold whitespace-nowrap;
+    }
+
+    .status-menunggu {
+        @apply bg-amber-50 text-amber-700 ring-1 ring-inset ring-amber-600/20;
+    }
+
+    .status-proses {
+        @apply bg-sky-50 text-sky-700 ring-1 ring-inset ring-sky-600/20;
+    }
+
+    .status-siap {
+        @apply bg-emerald-50 text-emerald-700 ring-1 ring-inset ring-emerald-600/20;
+    }
+
+    .status-selesai {
+        @apply bg-slate-100 text-slate-700 ring-1 ring-inset ring-slate-600/15;
+    }
+
+    .badge-paid {
+        @apply inline-flex items-center rounded-full px-2.5 py-1 text-xs font-semibold whitespace-nowrap bg-emerald-50 text-emerald-700 ring-1 ring-inset ring-emerald-600/20;
+    }
+
+    .badge-unpaid {
+        @apply inline-flex items-center rounded-full px-2.5 py-1 text-xs font-semibold whitespace-nowrap bg-rose-50 text-rose-700 ring-1 ring-inset ring-rose-600/20;
+    }
+
+    .alert-success {
+        @apply flex items-center gap-3 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-800 mb-5;
+    }
+
+    .alert-error {
+        @apply rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800 mb-5 space-y-1;
+    }
+}
